@@ -1,0 +1,24 @@
+[
+  {
+    "id": "pe1",
+    "uid": "PE_001",
+    "productId": "p1",
+    "ruleType": "segment",
+    "condition": "equals",
+    "value": "CORPORATE",
+    "status": "active",
+    "createdAt": "2026-03-13T09:14:00.000Z",
+    "updatedAt": "2026-03-13T09:14:00.000Z"
+  },
+  {
+    "id": "pe2",
+    "uid": "PE_002",
+    "productId": "p1",
+    "ruleType": "country",
+    "condition": "in",
+    "value": "India,Singapore,UAE",
+    "status": "active",
+    "createdAt": "2026-03-13T09:14:00.000Z",
+    "updatedAt": "2026-03-13T09:14:00.000Z"
+  }
+]

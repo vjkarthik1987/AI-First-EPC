@@ -1,0 +1,29 @@
+[
+  {
+    "id": "am1",
+    "name": "Deal Value Matrix Small",
+    "entityType": "deal",
+    "minValue": 0,
+    "maxValue": 100000,
+    "approverRole": "manager",
+    "status": "active"
+  },
+  {
+    "id": "am2",
+    "name": "Deal Value Matrix Medium",
+    "entityType": "deal",
+    "minValue": 100001,
+    "maxValue": 1000000,
+    "approverRole": "director",
+    "status": "active"
+  },
+  {
+    "id": "am3",
+    "name": "Deal Value Matrix Large",
+    "entityType": "deal",
+    "minValue": 1000001,
+    "maxValue": 999999999,
+    "approverRole": "cfo",
+    "status": "active"
+  }
+]

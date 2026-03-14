@@ -1,0 +1,16 @@
+[
+  {
+    "id": "br1",
+    "code": "RUN-20260331-01",
+    "cycleId": "bc1",
+    "periodStart": "2026-03-01",
+    "periodEnd": "2026-03-31",
+    "consolidated": false,
+    "templateName": "enterprise-standard",
+    "status": "completed",
+    "invoiceCount": 1,
+    "totalAmount": 236,
+    "createdAt": "2026-03-31T18:00:00.000Z",
+    "updatedAt": "2026-03-31T18:00:00.000Z"
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "id": "pt1",
+    "code": "PARTNER_ALPHA",
+    "name": "Partner Alpha",
+    "status": "active",
+    "hierarchyLevel": "partner",
+    "parentPartnerId": "",
+    "defaultSharePercent": 20,
+    "shareTiers": [
+      {
+        "upTo": 1000000,
+        "percent": 20
+      },
+      {
+        "upTo": 10000000,
+        "percent": 15
+      },
+      {
+        "upTo": 999999999,
+        "percent": 10
+      }
+    ]
+  },
+  {
+    "id": "pt2",
+    "code": "DIST_BETA",
+    "name": "Distributor Beta",
+    "status": "active",
+    "hierarchyLevel": "distributor",
+    "parentPartnerId": "pt1",
+    "defaultSharePercent": 12,
+    "shareTiers": [
+      {
+        "upTo": 1000000,
+        "percent": 12
+      },
+      {
+        "upTo": 999999999,
+        "percent": 10
+      }
+    ]
+  },
+  {
+    "id": "pt3",
+    "code": "AGENT_GAMMA",
+    "name": "Agent Gamma",
+    "status": "active",
+    "hierarchyLevel": "agent",
+    "parentPartnerId": "pt2",
+    "defaultSharePercent": 8,
+    "shareTiers": [
+      {
+        "upTo": 999999999,
+        "percent": 8
+      }
+    ]
+  }
+]

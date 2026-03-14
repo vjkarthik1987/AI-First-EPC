@@ -1,0 +1,47 @@
+[
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "t1",
+    "entityType": "pricing_rule",
+    "entityId": "r4",
+    "status": "pending",
+    "assignedRole": "approver"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "t2",
+    "entityType": "deal",
+    "entityId": "d2",
+    "status": "pending",
+    "assignedRole": "approver"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "t3",
+    "entityType": "deal",
+    "entityId": "d3",
+    "status": "pending",
+    "assignedRole": "approver"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "t4",
+    "entityType": "pricing_rule",
+    "entityId": "r9",
+    "status": "pending",
+    "assignedRole": "approver"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "t5",
+    "entityType": "deal",
+    "entityId": "d5",
+    "status": "pending",
+    "assignedRole": "approver"
+  }
+]

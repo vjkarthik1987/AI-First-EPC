@@ -1,0 +1,59 @@
+[
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "pv1",
+    "ruleId": "r1",
+    "productCode": "FX_PAY",
+    "versionNumber": 1,
+    "snapshot": {
+      "id": "r1",
+      "ruleNo": "RULE-101",
+      "name": "FX SME Gold",
+      "value": 0.45,
+      "ruleType": "percent",
+      "status": "approved"
+    },
+    "createdBy": "approver@example.com",
+    "releaseStage": "prod",
+    "notes": "Initial production release"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "pv2",
+    "ruleId": "r2",
+    "productCode": "FX_PAY",
+    "versionNumber": 1,
+    "snapshot": {
+      "id": "r2",
+      "ruleNo": "RULE-102",
+      "name": "FX Corporate Platinum",
+      "value": 0.28,
+      "ruleType": "percent",
+      "status": "approved"
+    },
+    "createdBy": "approver@example.com",
+    "releaseStage": "prod",
+    "notes": "Initial production release"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "pv3",
+    "ruleId": "r5",
+    "productCode": "TRADE_FIN",
+    "versionNumber": 1,
+    "snapshot": {
+      "id": "r5",
+      "ruleNo": "RULE-105",
+      "name": "Trade Finance Corporate Gold",
+      "value": 0.52,
+      "ruleType": "percent",
+      "status": "approved"
+    },
+    "createdBy": "approver@example.com",
+    "releaseStage": "uat",
+    "notes": "Awaiting prod promotion"
+  }
+]

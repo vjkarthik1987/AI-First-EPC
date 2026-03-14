@@ -1,0 +1,16 @@
+[
+  {
+    "id": "ps1",
+    "runId": "sr1",
+    "partnerId": "pt1",
+    "partnerName": "Partner Alpha",
+    "periodStart": "2026-03-01",
+    "periodEnd": "2026-03-31",
+    "invoiceCount": 2,
+    "grossAmount": 9586.04,
+    "settlementAmount": 1437.88,
+    "variance": 8148.16,
+    "currency": "AED",
+    "status": "generated"
+  }
+]

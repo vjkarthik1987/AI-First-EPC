@@ -1,0 +1,92 @@
+[
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "q1",
+    "topic": "event-stream",
+    "type": "observability.snapshot",
+    "payload": {
+      "service": "gateway"
+    },
+    "requestId": "seed-q1",
+    "status": "processed",
+    "attempts": 0,
+    "maxAttempts": 3
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:34.659Z",
+    "id": "q2",
+    "topic": "event-stream",
+    "type": "pricing.rule.pending",
+    "payload": {
+      "ruleId": "r9"
+    },
+    "requestId": "seed-q2",
+    "status": "processed",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "startedAt": "2026-03-13T17:13:34.648Z",
+    "processedAt": "2026-03-13T17:13:34.658Z"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "q3",
+    "topic": "event-stream",
+    "type": "fx.rates.refresh",
+    "payload": {
+      "provider": "seeded"
+    },
+    "requestId": "seed-q3",
+    "status": "processed",
+    "attempts": 0,
+    "maxAttempts": 3
+  },
+  {
+    "id": "2f62f92d-8c6e-477b-a34d-e553315c1f1d",
+    "createdAt": "2026-03-13T17:13:37.579Z",
+    "updatedAt": "2026-03-13T17:13:37.601Z",
+    "topic": "event-stream",
+    "type": "fx.rates.refreshed",
+    "payload": {
+      "provider": "frankfurter",
+      "bases": [
+        "USD",
+        "EUR",
+        "GBP",
+        "INR"
+      ],
+      "count": 4
+    },
+    "requestId": "fx-poller",
+    "status": "processed",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "startedAt": "2026-03-13T17:13:37.591Z",
+    "processedAt": "2026-03-13T17:13:37.599Z"
+  },
+  {
+    "id": "29a51cff-8f7f-45c2-8053-00b60283f465",
+    "createdAt": "2026-03-13T17:15:32.974Z",
+    "updatedAt": "2026-03-13T17:15:32.992Z",
+    "topic": "event-stream",
+    "type": "fx.rates.refreshed",
+    "payload": {
+      "provider": "frankfurter",
+      "bases": [
+        "USD",
+        "EUR",
+        "GBP",
+        "INR"
+      ],
+      "count": 4
+    },
+    "requestId": "fx-poller",
+    "status": "processed",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "startedAt": "2026-03-13T17:15:32.984Z",
+    "processedAt": "2026-03-13T17:15:32.991Z"
+  }
+]

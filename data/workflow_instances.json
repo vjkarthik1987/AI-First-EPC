@@ -1,0 +1,36 @@
+[
+  {
+    "id": "wi1",
+    "workflowDefinitionId": "wf2",
+    "entityType": "deal",
+    "entityId": "d3",
+    "triggerEvent": "deal_created",
+    "startedBy": "admin@example.com",
+    "status": "in_progress",
+    "createdAt": "2026-03-13T12:00:00.000Z",
+    "steps": [
+      {
+        "id": "wf2_step_1",
+        "name": "Commercial Approval",
+        "type": "approval",
+        "assignedRole": "director",
+        "status": "pending",
+        "dueHours": 24,
+        "dueAt": "2026-03-14T12:00:00.000Z",
+        "condition": "",
+        "notes": ""
+      },
+      {
+        "id": "wf2_step_2",
+        "name": "Finance Approval",
+        "type": "approval",
+        "assignedRole": "finance",
+        "status": "queued",
+        "dueHours": 24,
+        "dueAt": "2026-03-15T12:00:00.000Z",
+        "condition": "",
+        "notes": ""
+      }
+    ]
+  }
+]

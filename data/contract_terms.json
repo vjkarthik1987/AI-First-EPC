@@ -1,0 +1,11 @@
+[
+  {
+    "id": "term1",
+    "contractId": "ct1",
+    "productCode": "FX_PAY",
+    "termType": "pricing_precedence",
+    "termValue": "contract_overrides_standard_rule",
+    "notes": "Use contract price when active",
+    "status": "active"
+  }
+]

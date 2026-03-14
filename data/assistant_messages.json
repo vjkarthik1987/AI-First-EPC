@@ -1,0 +1,47 @@
+[
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "m1",
+    "role": "assistant",
+    "prompt": "Where is leakage risk?",
+    "answer": "Leakage is currently driven by pending approvals and rated-but-not-invoiced lag, especially on fallback-rated events.",
+    "actor": "system"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "m2",
+    "role": "assistant",
+    "prompt": "Best pricing rule?",
+    "answer": "FX Corporate Platinum is currently the sharpest approved price.",
+    "actor": "system"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "m3",
+    "role": "assistant",
+    "prompt": "How does FX work?",
+    "answer": "The FX adapter can poll provider APIs, store snapshots, convert charges into billing currency, and expose feed freshness in observability.",
+    "actor": "system"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "m4",
+    "role": "assistant",
+    "prompt": "Who is most profitable?",
+    "answer": "Aster Corporate Treasury and Meridian Export Bank are currently the strongest customers by margin.",
+    "actor": "system"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "m5",
+    "role": "assistant",
+    "prompt": "What is the forecast?",
+    "answer": "The next-quarter forecast is healthy, but governance clearance and leakage reduction will improve confidence.",
+    "actor": "system"
+  }
+]

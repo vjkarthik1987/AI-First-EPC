@@ -1,0 +1,24 @@
+[
+  {
+    "id": "pc1",
+    "uid": "PC_001",
+    "productId": "p1",
+    "channel": "api",
+    "enabled": true,
+    "channelPricingModifier": 1,
+    "status": "active",
+    "createdAt": "2026-03-13T09:14:00.000Z",
+    "updatedAt": "2026-03-13T09:14:00.000Z"
+  },
+  {
+    "id": "pc2",
+    "uid": "PC_002",
+    "productId": "p1",
+    "channel": "branch",
+    "enabled": true,
+    "channelPricingModifier": 1.05,
+    "status": "active",
+    "createdAt": "2026-03-13T09:14:00.000Z",
+    "updatedAt": "2026-03-13T09:14:00.000Z"
+  }
+]

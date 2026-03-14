@@ -1,0 +1,29 @@
+[
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "u_admin",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "role": "admin",
+    "passwordHash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "u_approver",
+    "name": "Approver User",
+    "email": "approver@example.com",
+    "role": "approver",
+    "passwordHash": "1c391319644c0c6e9f5955e44e55862a8fd27b3b9d9863456500096ccf512db3"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "u_analyst",
+    "name": "Analyst User",
+    "email": "analyst@example.com",
+    "role": "analyst",
+    "passwordHash": "20249749412d73a3f5799f6f1dcf910e7b4aa3ce4de133b1f8a63c044792a4e9"
+  }
+]

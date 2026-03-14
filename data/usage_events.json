@@ -1,0 +1,37 @@
+[
+  {
+    "id": "evt_seed_1",
+    "customerId": "c1",
+    "productCode": "FX_PAY",
+    "amount": 1200,
+    "units": 1200,
+    "currency": "USD",
+    "billingCurrency": "USD",
+    "corridor": "USD/USD",
+    "channel": "API",
+    "eventType": "usage",
+    "status": "rated",
+    "sourceSystem": "seed",
+    "usageRecordId": "u1",
+    "latestVersion": 1,
+    "createdAt": "2026-03-01T08:00:00.000Z",
+    "updatedAt": "2026-03-01T08:00:00.000Z"
+  },
+  {
+    "id": "evt_seed_2",
+    "customerId": "c2",
+    "productCode": "CASH_MGMT",
+    "amount": 800,
+    "units": 800,
+    "currency": "USD",
+    "billingCurrency": "USD",
+    "corridor": "USD/USD",
+    "channel": "Portal",
+    "eventType": "usage",
+    "status": "rejected",
+    "sourceSystem": "seed",
+    "rejectionReason": "Missing product mapping",
+    "createdAt": "2026-03-02T08:00:00.000Z",
+    "updatedAt": "2026-03-02T08:00:00.000Z"
+  }
+]

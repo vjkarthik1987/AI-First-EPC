@@ -1,0 +1,20 @@
+[
+  {
+    "id": "pa1",
+    "partnerId": "pt1",
+    "accountName": "Partner Alpha Main",
+    "bankName": "Global Bank",
+    "accountNoMasked": "****1122",
+    "payoutCurrency": "USD",
+    "status": "active"
+  },
+  {
+    "id": "pa2",
+    "partnerId": "pt2",
+    "accountName": "Distributor Beta Ops",
+    "bankName": "Regional Bank",
+    "accountNoMasked": "****3344",
+    "payoutCurrency": "AED",
+    "status": "active"
+  }
+]

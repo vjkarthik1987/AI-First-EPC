@@ -1,0 +1,13 @@
+[
+  {
+    "id": "cr1",
+    "contractId": "ct1",
+    "customerId": "c1",
+    "productCode": "FX_PAY",
+    "thresholdType": "volume",
+    "thresholdValue": 8000000,
+    "rebatePercent": 2,
+    "accrualAmount": 0,
+    "status": "active"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "tnt1",
+    "code": "BANK_GULF",
+    "name": "Gulf Universal Bank",
+    "region": "MEA",
+    "status": "active",
+    "deploymentModel": "private-cloud"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "tnt2",
+    "code": "PAY_AXIS",
+    "name": "PayAxis Fintech Group",
+    "region": "APAC",
+    "status": "active",
+    "deploymentModel": "saas"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "tnt3",
+    "code": "TRADE_HUB",
+    "name": "TradeHub Holdings",
+    "region": "Europe",
+    "status": "active",
+    "deploymentModel": "hybrid"
+  }
+]

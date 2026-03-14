@@ -1,0 +1,18 @@
+[
+  {
+    "id": "map1",
+    "pipelineId": "pipe1",
+    "sourceField": "customer_no",
+    "targetField": "customerId",
+    "transformRule": "lookupCustomer",
+    "required": true
+  },
+  {
+    "id": "map2",
+    "pipelineId": "pipe1",
+    "sourceField": "txn_value",
+    "targetField": "amount",
+    "transformRule": "toNumber",
+    "required": true
+  }
+]

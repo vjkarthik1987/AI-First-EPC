@@ -1,0 +1,30 @@
+[
+  {
+    "id": "cmp1",
+    "uid": "CMP_1001",
+    "code": "CMP_CORP_Q2",
+    "name": "Corporate Q2 FX Push",
+    "description": "Q2 corporate FX growth campaign",
+    "discountPercent": 5,
+    "startDate": "2026-04-01T00:00:00Z",
+    "endDate": "2026-06-30T23:59:59Z",
+    "scopeProductCode": "FX_PAY",
+    "channel": "api",
+    "status": "active",
+    "owner": "admin@example.com"
+  },
+  {
+    "id": "cmp2",
+    "uid": "CMP_1002",
+    "code": "CMP_MOBILE_CASH",
+    "name": "Mobile Cash Management Drive",
+    "description": "Mobile-led SME acquisition",
+    "discountPercent": 8,
+    "startDate": "2026-05-01T00:00:00Z",
+    "endDate": "2026-08-31T23:59:59Z",
+    "scopeProductCode": "CASH_MGMT",
+    "channel": "mobile",
+    "status": "planned",
+    "owner": "admin@example.com"
+  }
+]

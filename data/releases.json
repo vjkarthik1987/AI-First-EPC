@@ -1,0 +1,41 @@
+[
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "rel1",
+    "entityType": "pricing_rule",
+    "entityId": "r1",
+    "versionId": "pv1",
+    "productCode": "FX_PAY",
+    "sourceStage": "uat",
+    "targetStage": "prod",
+    "promotedBy": "approver@example.com",
+    "status": "promoted"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "rel2",
+    "entityType": "pricing_rule",
+    "entityId": "r2",
+    "versionId": "pv2",
+    "productCode": "FX_PAY",
+    "sourceStage": "uat",
+    "targetStage": "prod",
+    "promotedBy": "admin@example.com",
+    "status": "promoted"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "rel3",
+    "entityType": "pricing_rule",
+    "entityId": "r5",
+    "versionId": "pv3",
+    "productCode": "TRADE_FIN",
+    "sourceStage": "draft",
+    "targetStage": "uat",
+    "promotedBy": "approver@example.com",
+    "status": "promoted"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "ap1",
+    "name": "Pricing Decision API",
+    "version": "v1",
+    "audience": "internal",
+    "status": "ga",
+    "latencyMsP95": 42,
+    "throughputRps": 1200,
+    "path": "/pricing/decide"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "ap2",
+    "name": "Deal Pricing API",
+    "version": "v1",
+    "audience": "relationship-managers",
+    "status": "beta",
+    "latencyMsP95": 65,
+    "throughputRps": 400,
+    "path": "/deals/price"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "ap3",
+    "name": "FX Rates API",
+    "version": "v1",
+    "audience": "platform",
+    "status": "ga",
+    "latencyMsP95": 28,
+    "throughputRps": 900,
+    "path": "/fx/rates"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "ap4",
+    "name": "Invoice Generation API",
+    "version": "v1",
+    "audience": "finance",
+    "status": "ga",
+    "latencyMsP95": 88,
+    "throughputRps": 160,
+    "path": "/billing/generate"
+  }
+]

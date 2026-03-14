@@ -1,0 +1,23 @@
+[
+  {
+    "id": "sla1",
+    "name": "Rule Approval SLA",
+    "entityType": "rule",
+    "targetHours": 24,
+    "status": "active"
+  },
+  {
+    "id": "sla2",
+    "name": "Deal Approval SLA",
+    "entityType": "deal",
+    "targetHours": 48,
+    "status": "active"
+  },
+  {
+    "id": "sla3",
+    "name": "Dispute Resolution SLA",
+    "entityType": "dispute",
+    "targetHours": 72,
+    "status": "active"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "ct1",
+    "tenantId": "tnt1",
+    "customerId": "c2",
+    "title": "Aster Treasury Master Pricing Agreement",
+    "status": "active",
+    "renewalDate": "2027-01-31",
+    "owner": "admin@example.com",
+    "clauseSummary": "FX and treasury pricing with annual review, partner settlement on cross-border corridors."
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "ct2",
+    "tenantId": "tnt2",
+    "customerId": "c6",
+    "title": "Orchid Digital Wallet API Agreement",
+    "status": "active",
+    "renewalDate": "2026-11-30",
+    "owner": "analyst@example.com",
+    "clauseSummary": "Monthly subscription, overage billing, onboarding credits, SLA linked penalties."
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "ct3",
+    "tenantId": "tnt3",
+    "customerId": "c7",
+    "title": "Meridian Export Pricing Term Sheet",
+    "status": "review",
+    "renewalDate": "2026-09-15",
+    "owner": "approver@example.com",
+    "clauseSummary": "Virtual account pricing, threshold discounts, maker-checker for exceptions."
+  }
+]

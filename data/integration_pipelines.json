@@ -1,0 +1,24 @@
+[
+  {
+    "id": "pipe1",
+    "name": "Core Banking Usage Feed",
+    "sourceSystem": "Temenos",
+    "targetDomain": "charging",
+    "schedule": "*/15 * * * *",
+    "transport": "https",
+    "endpoint": "https://corebank.example.com/usage",
+    "status": "active",
+    "createdAt": "2026-03-13T10:00:00.000Z"
+  },
+  {
+    "id": "pipe2",
+    "name": "Treasury Trades Kafka Stream",
+    "sourceSystem": "Treasury",
+    "targetDomain": "pricing",
+    "schedule": "streaming",
+    "transport": "kafka",
+    "endpoint": "kafka://treasury-pricing-topic",
+    "status": "active",
+    "createdAt": "2026-03-13T10:05:00.000Z"
+  }
+]

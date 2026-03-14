@@ -1,0 +1,13 @@
+[
+  {
+    "id": "cn1",
+    "invoiceId": "inv1",
+    "customerId": "c1",
+    "amount": 10,
+    "currency": "USD",
+    "reason": "Service recovery credit",
+    "status": "generated",
+    "createdAt": "2026-03-11T10:00:00.000Z",
+    "updatedAt": "2026-03-11T10:00:00.000Z"
+  }
+]

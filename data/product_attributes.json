@@ -1,0 +1,36 @@
+[
+  {
+    "id": "pa1",
+    "uid": "PA_001",
+    "productId": "p1",
+    "attributeName": "currency",
+    "attributeType": "commercial",
+    "valueType": "enum",
+    "allowedValues": [
+      "USD",
+      "EUR",
+      "INR"
+    ],
+    "required": true,
+    "status": "active",
+    "createdAt": "2026-03-13T09:14:00.000Z",
+    "updatedAt": "2026-03-13T09:14:00.000Z"
+  },
+  {
+    "id": "pa2",
+    "uid": "PA_002",
+    "productId": "p1",
+    "attributeName": "channel",
+    "attributeType": "distribution",
+    "valueType": "enum",
+    "allowedValues": [
+      "api",
+      "branch",
+      "mobile"
+    ],
+    "required": true,
+    "status": "active",
+    "createdAt": "2026-03-13T09:14:00.000Z",
+    "updatedAt": "2026-03-13T09:14:00.000Z"
+  }
+]

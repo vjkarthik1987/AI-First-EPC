@@ -1,0 +1,96 @@
+[
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "e1",
+    "type": "system.seed.completed",
+    "requestId": "seed-001",
+    "payload": {
+      "entities": 16,
+      "status": "ok"
+    }
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "e2",
+    "type": "pricing.rule.approved",
+    "requestId": "seed-002",
+    "payload": {
+      "ruleId": "r1",
+      "actor": "approver@example.com"
+    }
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "e3",
+    "type": "billing.invoice.generated",
+    "requestId": "seed-003",
+    "payload": {
+      "invoiceId": "i4",
+      "actor": "admin@example.com",
+      "total": 4017.6
+    }
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "e4",
+    "type": "fx.rates.refreshed",
+    "requestId": "seed-004",
+    "payload": {
+      "provider": "seeded",
+      "bases": [
+        "USD",
+        "EUR",
+        "INR",
+        "AED"
+      ]
+    }
+  },
+  {
+    "id": "q2",
+    "createdAt": "2026-03-13T17:13:34.655Z",
+    "updatedAt": "2026-03-13T17:13:34.655Z",
+    "type": "pricing.rule.pending",
+    "payload": {
+      "ruleId": "r9"
+    },
+    "requestId": "seed-q2"
+  },
+  {
+    "id": "2f62f92d-8c6e-477b-a34d-e553315c1f1d",
+    "createdAt": "2026-03-13T17:13:37.595Z",
+    "updatedAt": "2026-03-13T17:13:37.595Z",
+    "type": "fx.rates.refreshed",
+    "payload": {
+      "provider": "frankfurter",
+      "bases": [
+        "USD",
+        "EUR",
+        "GBP",
+        "INR"
+      ],
+      "count": 4
+    },
+    "requestId": "fx-poller"
+  },
+  {
+    "id": "29a51cff-8f7f-45c2-8053-00b60283f465",
+    "createdAt": "2026-03-13T17:15:32.988Z",
+    "updatedAt": "2026-03-13T17:15:32.988Z",
+    "type": "fx.rates.refreshed",
+    "payload": {
+      "provider": "frankfurter",
+      "bases": [
+        "USD",
+        "EUR",
+        "GBP",
+        "INR"
+      ],
+      "count": 4
+    },
+    "requestId": "fx-poller"
+  }
+]

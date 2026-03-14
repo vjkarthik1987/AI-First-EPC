@@ -1,0 +1,21 @@
+[
+  {
+    "id": "rr1",
+    "eventId": "evt_seed_1",
+    "usageRecordId": "u1",
+    "customerId": "c1",
+    "productCode": "FX_PAY",
+    "version": 1,
+    "status": "processed",
+    "actor": "admin@example.com",
+    "notes": "Seeded run",
+    "stages": [
+      "ingest",
+      "enrich",
+      "resolve-price",
+      "finalize"
+    ],
+    "createdAt": "2026-03-01T08:00:00.000Z",
+    "updatedAt": "2026-03-01T08:00:00.000Z"
+  }
+]

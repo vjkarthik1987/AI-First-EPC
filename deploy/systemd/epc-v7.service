@@ -1,0 +1,14 @@
+[Unit]
+Description=AI-First EPC v7
+After=network.target
+
+[Service]
+WorkingDirectory=/opt/epc-v7
+ExecStart=/usr/bin/node scripts/start-all.js
+Restart=always
+EnvironmentFile=/opt/epc-v7/.env
+User=www-data
+Group=www-data
+
+[Install]
+WantedBy=multi-user.target

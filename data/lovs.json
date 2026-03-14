@@ -1,0 +1,122 @@
+[
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "lov1",
+    "domain": "PRODUCT_TYPE",
+    "value": "TRANSACTIONAL",
+    "label": "Transactional",
+    "sequence": 10,
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "lov2",
+    "domain": "PRODUCT_TYPE",
+    "value": "SUBSCRIPTION",
+    "label": "Subscription",
+    "sequence": 20,
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "lov3",
+    "domain": "PRODUCT_TYPE",
+    "value": "HYBRID",
+    "label": "Hybrid",
+    "sequence": 30,
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "lov4",
+    "domain": "SEGMENT",
+    "value": "SME",
+    "label": "SME",
+    "sequence": 10,
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "lov5",
+    "domain": "SEGMENT",
+    "value": "CORPORATE",
+    "label": "Corporate",
+    "sequence": 20,
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "lov6",
+    "domain": "SEGMENT",
+    "value": "FINTECH",
+    "label": "Fintech",
+    "sequence": 30,
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "lov7",
+    "domain": "RELATIONSHIP_TIER",
+    "value": "SILVER",
+    "label": "Silver",
+    "sequence": 10,
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "lov8",
+    "domain": "RELATIONSHIP_TIER",
+    "value": "GOLD",
+    "label": "Gold",
+    "sequence": 20,
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "lov9",
+    "domain": "RELATIONSHIP_TIER",
+    "value": "PLATINUM",
+    "label": "Platinum",
+    "sequence": 30,
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "lov10",
+    "domain": "RULE_TYPE",
+    "value": "PERCENT",
+    "label": "Percent",
+    "sequence": 10,
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "lov11",
+    "domain": "RULE_TYPE",
+    "value": "FLAT",
+    "label": "Flat",
+    "sequence": 20,
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "lov12",
+    "domain": "RULE_TYPE",
+    "value": "MONTHLY",
+    "label": "Monthly",
+    "sequence": 30,
+    "status": "active"
+  }
+]

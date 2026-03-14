@@ -1,0 +1,49 @@
+[
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "b1",
+    "tenantId": "tnt1",
+    "code": "TREASURY_360",
+    "name": "Treasury 360 Bundle",
+    "productCodes": [
+      "FX_PAY",
+      "CASH_MGMT",
+      "VIRTUAL_ACCT"
+    ],
+    "bundleDiscountPercent": 8,
+    "pricingMode": "bundle-discount",
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "b2",
+    "tenantId": "tnt2",
+    "code": "FINTECH_SCALE",
+    "name": "Fintech Scale Bundle",
+    "productCodes": [
+      "API_BANK",
+      "CARD_SWITCH",
+      "COLLECT"
+    ],
+    "bundleDiscountPercent": 6,
+    "pricingMode": "bundle-discount",
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "b3",
+    "tenantId": "tnt3",
+    "code": "TRADE_PLUS",
+    "name": "Trade Plus Bundle",
+    "productCodes": [
+      "TRADE_FIN",
+      "FX_PAY"
+    ],
+    "bundleDiscountPercent": 4,
+    "pricingMode": "bundle-discount",
+    "status": "active"
+  }
+]

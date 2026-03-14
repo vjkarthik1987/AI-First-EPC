@@ -1,0 +1,14 @@
+[
+  {
+    "id": "sr1",
+    "partnerId": "pt1",
+    "partnerName": "Partner Alpha",
+    "periodStart": "2026-03-01",
+    "periodEnd": "2026-03-31",
+    "invoiceIds": [
+      "i1",
+      "i2"
+    ],
+    "status": "generated"
+  }
+]

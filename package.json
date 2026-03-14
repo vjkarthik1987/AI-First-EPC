@@ -1,0 +1,11 @@
+{
+  "name": "ai-first-epc-v14-profitability-forecasting",
+  "version": "14.0.0",
+  "private": true,
+  "description": "AI-first EPC v14 with profitability analytics, forecasting, and stronger simulations",
+  "scripts": {
+    "seed": "node scripts/seed.js",
+    "start": "node scripts/start-all.js",
+    "backup": "node scripts/backup-data.js"
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "co1",
+    "contractId": "ct1",
+    "customerId": "c1",
+    "productCode": "FX_PAY",
+    "overrideType": "percent",
+    "overrideValue": 0.28,
+    "currency": "USD",
+    "effectiveFrom": "2026-01-01",
+    "effectiveTo": "2026-12-31",
+    "status": "active"
+  }
+]

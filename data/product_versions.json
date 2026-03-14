@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pver1",
+    "uid": "PVER_001",
+    "productId": "p1",
+    "version": "v1",
+    "status": "prod",
+    "createdBy": "seed",
+    "createdAt": "2026-03-13T09:14:00.000Z",
+    "updatedAt": "2026-03-13T09:14:00.000Z"
+  },
+  {
+    "id": "pver2",
+    "uid": "PVER_002",
+    "productId": "p1",
+    "version": "v2",
+    "status": "uat",
+    "createdBy": "seed",
+    "createdAt": "2026-03-13T09:14:00.000Z",
+    "updatedAt": "2026-03-13T09:14:00.000Z"
+  }
+]

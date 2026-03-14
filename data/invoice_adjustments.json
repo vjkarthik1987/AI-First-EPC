@@ -1,0 +1,35 @@
+[
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "adj1",
+    "customerId": "c1",
+    "kind": "credit",
+    "amount": -50,
+    "currency": "AED",
+    "reason": "Launch support credit",
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "adj2",
+    "customerId": "c6",
+    "kind": "debit",
+    "amount": 120,
+    "currency": "USD",
+    "reason": "Premium support uplift",
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "adj3",
+    "customerId": "c7",
+    "kind": "credit",
+    "amount": -180,
+    "currency": "EUR",
+    "reason": "Annual commitment rebate",
+    "status": "active"
+  }
+]

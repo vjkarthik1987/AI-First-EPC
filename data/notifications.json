@@ -1,0 +1,42 @@
+[
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "n1",
+    "title": "Approvals waiting",
+    "kind": "approval",
+    "audience": "approver",
+    "read": false,
+    "message": "There are 5 pending pricing and deal approvals."
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "n2",
+    "title": "Leakage watchlist updated",
+    "kind": "risk",
+    "audience": "admin",
+    "read": false,
+    "message": "Pending-rule fallback events increased for Collections and Card Switch."
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "n3",
+    "title": "Contract review due",
+    "kind": "contract",
+    "audience": "analyst",
+    "read": false,
+    "message": "Meridian Export Pricing Term Sheet is in review and needs action."
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "n4",
+    "title": "FX feed healthy",
+    "kind": "fx",
+    "audience": "all",
+    "read": false,
+    "message": "FX polling adapters are configured and ready to refresh."
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "pv1",
+    "uid": "PV_001",
+    "productId": "p1",
+    "code": "FX_PAY_STD",
+    "name": "FX Pay Standard",
+    "attributes": {
+      "settlement": "T+1",
+      "channel": "api"
+    },
+    "status": "active",
+    "createdAt": "2026-03-13T09:14:00.000Z",
+    "updatedAt": "2026-03-13T09:14:00.000Z"
+  },
+  {
+    "id": "pv2",
+    "uid": "PV_002",
+    "productId": "p2",
+    "code": "CASH_MGMT_PREM",
+    "name": "Cash Management Premium",
+    "attributes": {
+      "sweeps": "enabled"
+    },
+    "status": "active",
+    "createdAt": "2026-03-13T09:14:00.000Z",
+    "updatedAt": "2026-03-13T09:14:00.000Z"
+  }
+]

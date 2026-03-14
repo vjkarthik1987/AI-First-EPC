@@ -1,0 +1,58 @@
+[
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "wf1",
+    "name": "Pricing Rule Approval",
+    "entityType": "pricing_rule",
+    "steps": [
+      "maker submission",
+      "approver review",
+      "approval decision",
+      "event publication"
+    ],
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "wf2",
+    "name": "Deal Approval",
+    "entityType": "deal",
+    "steps": [
+      "maker submission",
+      "commercial review",
+      "approver decision",
+      "audit + event"
+    ],
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "wf3",
+    "name": "Invoice Dispute Resolution",
+    "entityType": "dispute",
+    "steps": [
+      "raise dispute",
+      "assign owner",
+      "review evidence",
+      "close dispute"
+    ],
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "wf4",
+    "name": "FX Refresh Monitoring",
+    "entityType": "fx",
+    "steps": [
+      "poll provider",
+      "store snapshot",
+      "emit health event",
+      "surface observability"
+    ],
+    "status": "active"
+  }
+]

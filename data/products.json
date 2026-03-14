@@ -1,0 +1,112 @@
+[
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "p1",
+    "code": "FX_PAY",
+    "name": "Cross Border FX Payments",
+    "type": "transactional",
+    "productFamily": "Payments",
+    "billingModel": "usage",
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "p2",
+    "code": "CASH_MGMT",
+    "name": "Cash Management Suite",
+    "type": "subscription",
+    "productFamily": "Treasury",
+    "billingModel": "monthly",
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "p3",
+    "code": "COLLECT",
+    "name": "Collections & Receivables",
+    "type": "usage",
+    "productFamily": "Receivables",
+    "billingModel": "usage",
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "p4",
+    "code": "TRADE_FIN",
+    "name": "Trade Finance Pricing",
+    "type": "transactional",
+    "productFamily": "Trade",
+    "billingModel": "usage",
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "p5",
+    "code": "API_BANK",
+    "name": "Banking API Package",
+    "type": "subscription",
+    "productFamily": "Embedded Finance",
+    "billingModel": "monthly",
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "p6",
+    "code": "MERCHANT_PLUS",
+    "name": "Merchant Services Plus",
+    "type": "hybrid",
+    "productFamily": "Acquiring",
+    "billingModel": "hybrid",
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "p7",
+    "code": "VIRTUAL_ACCT",
+    "name": "Virtual Accounts",
+    "type": "hybrid",
+    "productFamily": "Cash Management",
+    "billingModel": "usage",
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "p8",
+    "code": "CARD_SWITCH",
+    "name": "Card Switch Processing",
+    "type": "transactional",
+    "productFamily": "Cards",
+    "billingModel": "usage",
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "p9",
+    "code": "CORRIDOR_PLUS",
+    "name": "FX Corridor Premium",
+    "type": "transactional",
+    "productFamily": "FX",
+    "billingModel": "usage",
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "p10",
+    "code": "TREASURY_BUNDLE",
+    "name": "Treasury Bundle Shell",
+    "type": "bundle-shell",
+    "productFamily": "Treasury",
+    "billingModel": "bundle",
+    "status": "active"
+  }
+]

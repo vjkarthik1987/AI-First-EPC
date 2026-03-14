@@ -1,0 +1,14 @@
+[
+  {
+    "id": "bc1",
+    "code": "MONTH_END_APAC",
+    "name": "Month End APAC",
+    "frequency": "monthly",
+    "periodStart": "2026-03-01",
+    "periodEnd": "2026-03-31",
+    "invoiceDay": 31,
+    "status": "active",
+    "createdAt": "2026-03-01T00:00:00.000Z",
+    "updatedAt": "2026-03-01T00:00:00.000Z"
+  }
+]

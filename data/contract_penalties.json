@@ -1,0 +1,12 @@
+[
+  {
+    "id": "cp1",
+    "contractId": "ct1",
+    "customerId": "c1",
+    "productCode": "FX_PAY",
+    "penaltyType": "under_commitment",
+    "triggerValue": "below_80pct_commitment",
+    "penaltyAmount": 5000,
+    "status": "active"
+  }
+]

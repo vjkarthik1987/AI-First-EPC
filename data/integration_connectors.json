@@ -1,0 +1,67 @@
+[
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "ic1",
+    "name": "Temenos T24 Adapter",
+    "system": "Temenos",
+    "category": "core-banking",
+    "protocol": "REST",
+    "status": "connected",
+    "owner": "platform-ops",
+    "syncMode": "near-real-time",
+    "endpoint": "http://localhost:3001/health"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "ic2",
+    "name": "Finacle Fees Feed",
+    "system": "Finacle",
+    "category": "core-banking",
+    "protocol": "SFTP",
+    "status": "connected",
+    "owner": "platform-ops",
+    "syncMode": "hourly",
+    "endpoint": "http://localhost:3002/health"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "ic3",
+    "name": "Salesforce Opportunity Sync",
+    "system": "Salesforce",
+    "category": "crm",
+    "protocol": "REST",
+    "status": "degraded",
+    "owner": "revops",
+    "syncMode": "event-driven",
+    "endpoint": "http://localhost:3999/not-found"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "ic4",
+    "name": "SAP Invoice Push",
+    "system": "SAP",
+    "category": "erp",
+    "protocol": "REST",
+    "status": "connected",
+    "owner": "finance-ops",
+    "syncMode": "event-driven",
+    "endpoint": "http://localhost:3007/health"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "ic5",
+    "name": "SWIFT gpi Events",
+    "system": "SWIFT",
+    "category": "payments",
+    "protocol": "MQ",
+    "status": "connected",
+    "owner": "payments-ops",
+    "syncMode": "real-time",
+    "endpoint": "http://localhost:3014/metrics"
+  }
+]

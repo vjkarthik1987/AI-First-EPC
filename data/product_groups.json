@@ -1,0 +1,24 @@
+[
+  {
+    "id": "pg1",
+    "uid": "PG_001",
+    "familyId": "pf1",
+    "code": "PAYMENTS_CORE",
+    "name": "Payments Core",
+    "description": "Core payment services",
+    "status": "active",
+    "createdAt": "2026-03-13T09:14:00.000Z",
+    "updatedAt": "2026-03-13T09:14:00.000Z"
+  },
+  {
+    "id": "pg2",
+    "uid": "PG_002",
+    "familyId": "pf2",
+    "code": "FX_SERVICES",
+    "name": "FX Services",
+    "description": "FX monetization services",
+    "status": "active",
+    "createdAt": "2026-03-13T09:14:00.000Z",
+    "updatedAt": "2026-03-13T09:14:00.000Z"
+  }
+]

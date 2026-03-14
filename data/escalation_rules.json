@@ -1,0 +1,18 @@
+[
+  {
+    "id": "er1",
+    "name": "Deal Escalation 48h",
+    "entityType": "deal",
+    "afterHours": 48,
+    "escalateToRole": "director",
+    "status": "active"
+  },
+  {
+    "id": "er2",
+    "name": "Rule Escalation 24h",
+    "entityType": "rule",
+    "afterHours": 24,
+    "escalateToRole": "finance",
+    "status": "active"
+  }
+]

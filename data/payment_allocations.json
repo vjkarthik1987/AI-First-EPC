@@ -1,0 +1,12 @@
+[
+  {
+    "id": "pa1",
+    "paymentId": "pay1",
+    "invoiceId": "inv1",
+    "customerId": "c1",
+    "amount": 150,
+    "currency": "USD",
+    "createdAt": "2026-03-10T10:01:00.000Z",
+    "updatedAt": "2026-03-10T10:01:00.000Z"
+  }
+]

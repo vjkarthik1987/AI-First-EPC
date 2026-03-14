@@ -1,0 +1,38 @@
+[
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "ir1",
+    "connectorId": "ic1",
+    "connectorName": "Temenos T24 Adapter",
+    "status": "success",
+    "recordsProcessed": 1820,
+    "lastRunAt": "2026-03-13T17:13:30.545Z",
+    "lagSeconds": 14,
+    "message": "Core banking sync healthy"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "ir2",
+    "connectorId": "ic3",
+    "connectorName": "Salesforce Opportunity Sync",
+    "status": "warning",
+    "recordsProcessed": 245,
+    "lastRunAt": "2026-03-13T17:13:30.545Z",
+    "lagSeconds": 310,
+    "message": "Webhook delay detected"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "ir3",
+    "connectorId": "ic4",
+    "connectorName": "SAP Invoice Push",
+    "status": "success",
+    "recordsProcessed": 96,
+    "lastRunAt": "2026-03-13T17:13:30.545Z",
+    "lagSeconds": 22,
+    "message": "Invoice push completed"
+  }
+]

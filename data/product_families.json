@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pf1",
+    "uid": "PF_001",
+    "code": "PAYMENTS",
+    "name": "Payments",
+    "description": "Payment monetization family",
+    "status": "active",
+    "createdAt": "2026-03-13T09:14:00.000Z",
+    "updatedAt": "2026-03-13T09:14:00.000Z"
+  },
+  {
+    "id": "pf2",
+    "uid": "PF_002",
+    "code": "TREASURY",
+    "name": "Treasury",
+    "description": "Treasury and FX family",
+    "status": "active",
+    "createdAt": "2026-03-13T09:14:00.000Z",
+    "updatedAt": "2026-03-13T09:14:00.000Z"
+  }
+]

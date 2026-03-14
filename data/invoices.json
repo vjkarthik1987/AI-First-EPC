@@ -1,0 +1,117 @@
+[
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "i1",
+    "customerId": "c2",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "description": "FX_PAY rated usage",
+        "amount": 0.22,
+        "currency": "USD"
+      }
+    ],
+    "subtotal": 0.22,
+    "taxPercent": 18,
+    "taxAmount": 0.04,
+    "adjustmentAmount": 0,
+    "total": 0.26,
+    "status": "generated"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "i2",
+    "customerId": "c1",
+    "currency": "AED",
+    "lineItems": [
+      {
+        "description": "CASH_MGMT rated usage",
+        "amount": 9179.31,
+        "currency": "AED"
+      },
+      {
+        "description": "Launch support credit",
+        "amount": -50,
+        "currency": "AED"
+      }
+    ],
+    "subtotal": 9129.31,
+    "taxPercent": 5,
+    "taxAmount": 456.47,
+    "adjustmentAmount": -50,
+    "total": 9585.78,
+    "status": "generated"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "i3",
+    "customerId": "c4",
+    "currency": "GBP",
+    "lineItems": [
+      {
+        "description": "TRADE_FIN rated usage",
+        "amount": 1257.36,
+        "currency": "GBP"
+      }
+    ],
+    "subtotal": 1257.36,
+    "taxPercent": 20,
+    "taxAmount": 251.47,
+    "adjustmentAmount": 0,
+    "total": 1508.83,
+    "status": "generated"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "i4",
+    "customerId": "c6",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "description": "API_BANK rated usage",
+        "amount": 3600,
+        "currency": "USD"
+      },
+      {
+        "description": "Premium support uplift",
+        "amount": 120,
+        "currency": "USD"
+      }
+    ],
+    "subtotal": 3720,
+    "taxPercent": 8,
+    "taxAmount": 297.6,
+    "adjustmentAmount": 120,
+    "total": 4017.6,
+    "status": "generated"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "i5",
+    "customerId": "c7",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "description": "VIRTUAL_ACCT rated usage",
+        "amount": 4784,
+        "currency": "EUR"
+      },
+      {
+        "description": "Annual commitment rebate",
+        "amount": -180,
+        "currency": "EUR"
+      }
+    ],
+    "subtotal": 4604,
+    "taxPercent": 19,
+    "taxAmount": 874.76,
+    "adjustmentAmount": -180,
+    "total": 5478.76,
+    "status": "generated"
+  }
+]

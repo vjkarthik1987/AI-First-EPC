@@ -1,0 +1,41 @@
+[
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "a1",
+    "action": "SEED_PLATFORM",
+    "entityType": "system",
+    "entityId": "seed",
+    "actor": "bootstrap",
+    "requestId": "seed-001",
+    "details": {
+      "note": "Initial v14 data load"
+    }
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "a2",
+    "action": "APPROVE_PRICING_RULE",
+    "entityType": "pricing_rule",
+    "entityId": "r1",
+    "actor": "approver@example.com",
+    "requestId": "seed-002",
+    "details": {
+      "value": 0.45
+    }
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "a3",
+    "action": "GENERATE_INVOICE",
+    "entityType": "invoice",
+    "entityId": "i4",
+    "actor": "admin@example.com",
+    "requestId": "seed-003",
+    "details": {
+      "total": 4017.6
+    }
+  }
+]

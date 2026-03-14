@@ -1,0 +1,65 @@
+[
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "tx1",
+    "country": "India",
+    "taxName": "GST",
+    "taxPercent": 18,
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "tx2",
+    "country": "UAE",
+    "taxName": "VAT",
+    "taxPercent": 5,
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "tx3",
+    "country": "UK",
+    "taxName": "VAT",
+    "taxPercent": 20,
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "tx4",
+    "country": "Germany",
+    "taxName": "VAT",
+    "taxPercent": 19,
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "tx5",
+    "country": "Singapore",
+    "taxName": "GST",
+    "taxPercent": 9,
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "tx6",
+    "country": "Malaysia",
+    "taxName": "SST",
+    "taxPercent": 8,
+    "status": "active"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "tx7",
+    "country": "KSA",
+    "taxName": "VAT",
+    "taxPercent": 15,
+    "status": "active"
+  }
+]

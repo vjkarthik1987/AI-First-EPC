@@ -1,0 +1,13 @@
+[
+  {
+    "id": "cc1",
+    "contractId": "ct1",
+    "customerId": "c1",
+    "productCode": "FX_PAY",
+    "commitmentType": "volume",
+    "targetValue": 10000000,
+    "currentValue": 6200000,
+    "period": "annual",
+    "status": "active"
+  }
+]

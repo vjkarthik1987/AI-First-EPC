@@ -1,0 +1,50 @@
+[
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "s1",
+    "partnerName": "Partner Alpha",
+    "invoiceId": "i1",
+    "sharePercent": 20,
+    "grossAmount": 0.26,
+    "settlementAmount": 0.05,
+    "currency": "USD",
+    "status": "generated"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "s2",
+    "partnerName": "Trade Partner Beta",
+    "invoiceId": "i3",
+    "sharePercent": 12,
+    "grossAmount": 1508.83,
+    "settlementAmount": 181.06,
+    "currency": "GBP",
+    "status": "generated"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "s3",
+    "partnerName": "API Alliance",
+    "invoiceId": "i4",
+    "sharePercent": 15,
+    "grossAmount": 4017.6,
+    "settlementAmount": 602.64,
+    "currency": "USD",
+    "status": "generated"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "s4",
+    "partnerName": "Treasury Network",
+    "invoiceId": "i5",
+    "sharePercent": 8,
+    "grossAmount": 5478.76,
+    "settlementAmount": 438.3,
+    "currency": "EUR",
+    "status": "generated"
+  }
+]

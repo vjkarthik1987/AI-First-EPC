@@ -1,0 +1,13 @@
+[
+  {
+    "id": "pay1",
+    "customerId": "c1",
+    "amount": 150,
+    "currency": "USD",
+    "method": "bank-transfer",
+    "reference": "BANK-REF-001",
+    "status": "received",
+    "createdAt": "2026-03-10T10:00:00.000Z",
+    "updatedAt": "2026-03-10T10:00:00.000Z"
+  }
+]

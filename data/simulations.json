@@ -1,0 +1,54 @@
+[
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "sim1",
+    "scenarioName": "FX fee optimization",
+    "productCode": "FX_PAY",
+    "baselineValue": 0.365,
+    "newValue": 0.34,
+    "expectedRevenueChangePct": -6.85,
+    "churnRisk": "low",
+    "explanation": "Slight reduction improves retention potential in competitive corridors.",
+    "fxImpact": "moderate"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "sim2",
+    "scenarioName": "Trade finance margin push",
+    "productCode": "TRADE_FIN",
+    "baselineValue": 0.52,
+    "newValue": 0.58,
+    "expectedRevenueChangePct": 11.54,
+    "churnRisk": "medium",
+    "explanation": "Margin improves but approval friction may rise.",
+    "fxImpact": "low"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "sim3",
+    "scenarioName": "API package discount",
+    "productCode": "API_BANK",
+    "baselineValue": 4200,
+    "newValue": 3900,
+    "expectedRevenueChangePct": -7.14,
+    "churnRisk": "low",
+    "explanation": "Competitive response move for fintech acquisition.",
+    "fxImpact": "none"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "sim4",
+    "scenarioName": "Virtual account premium positioning",
+    "productCode": "VIRTUAL_ACCT",
+    "baselineValue": 5200,
+    "newValue": 5700,
+    "expectedRevenueChangePct": 9.62,
+    "churnRisk": "medium",
+    "explanation": "Better margin for premium cash visibility clients.",
+    "fxImpact": "none"
+  }
+]

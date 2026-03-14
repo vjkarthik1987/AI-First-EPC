@@ -1,0 +1,24 @@
+[
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "dp1",
+    "invoiceId": "i2",
+    "customerId": "c1",
+    "severity": "medium",
+    "status": "open",
+    "reason": "Tax amount clarification requested",
+    "owner": "analyst@example.com"
+  },
+  {
+    "createdAt": "2026-03-13T17:13:30.545Z",
+    "updatedAt": "2026-03-13T17:13:30.545Z",
+    "id": "dp2",
+    "invoiceId": "i4",
+    "customerId": "c6",
+    "severity": "low",
+    "status": "watch",
+    "reason": "Subscription proration question",
+    "owner": "admin@example.com"
+  }
+]
